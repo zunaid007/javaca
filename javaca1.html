@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Layout</title>
+  <style>
+    .container {
+      width: 650px;
+      height: 850px;
+      border: 3px solid black;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #fff;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    .row {
+      display: flex;
+      width: 100%;
+      gap: 8px;
+    }
+    .b1 { background: #e7d3b3; }
+    .b2 { background: #d9b3e6; }
+    .b3 { background: #adffb4; }
+    .b4 { background: #ffb3b3; }
+    .b5 { background: #ffe7ad; }
+    .b6 { background: #cccccc; }
+    .b7 { background: #b3ffd9; }
+    .b8 { background: #e7b383; }
+    .b9 { background: #81b3e6; }
+    .b10 { background: #b3e6ff; }
+    .b11 { background: #b3d9ff; }
+
+    /* Size and label for each box (adjust as needed to match the image proportions) */
+    .row1 { height: 80px; }
+    .b1 { flex: 2; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b2 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b3 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+
+    .row2 { height: 60px; }
+    .b4 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b5 { flex: 2; display:flex; align-items:center; justify-content:center; font-size:24px;}
+
+    .row3 { height: 140px; }
+    .b6 { flex: 2; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b7 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+
+    .row4 { height: 220px; }
+    .b8 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b9 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b10 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+    .b11 { flex: 1; display:flex; align-items:center; justify-content:center; font-size:24px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="row row1">
+      <div class="b1">1</div>
+      <div class="b2">2</div>
+      <div class="b3">3</div>
+    </div>
+    <div class="row row2">
+      <div class="b4">4</div>
+      <div class="b5">5</div>
+    </div>
+    <div class="row row3">
+      <div class="b6">6</div>
+      <div class="b7">7</div>
+    </div>
+    <div class="row row4">
+      <div class="b8">8</div>
+      <div class="b9">9</div>
+      <div class="b10">10</div>
+      <div class="b11">11</div>
+    </div>
+  </div>
+</body>
+</html>
